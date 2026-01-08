@@ -1,0 +1,4 @@
+1. NOAA GSOD (Global Surface Summary of the Day)
+2. Weather Underground API
+3. ERA5 reanalysis data (for advanced features)
+4. Local weather station data
